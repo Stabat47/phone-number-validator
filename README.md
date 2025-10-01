@@ -88,3 +88,8 @@ Inspired by **[freeCodeCamp](https://www.freecodecamp.org/)** JavaScript project
 ## 📬 Contact
 
 Created by [@Stabat47](https://github.com/Stabat47) — feel free to reach out via email: **clensylandoh@gmail.com**
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License** — feel free to use and modify it
